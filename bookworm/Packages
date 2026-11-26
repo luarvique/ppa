@@ -1024,6 +1024,63 @@ Description: A software radio for AM and Digital Radio Mondiale (DRM)
  With Dream, DRM broadcasts can be received with an SDR dongle or
  a modified analog receiver (SW, MW, LW) and a PC with a sound card.
 
+Package: dream
+Version: 2.2-20261126
+Architecture: armhf
+Maintainer: Rafael Diniz <rafael@riseup.net>
+Installed-Size: 891
+Depends: libc6 (>= 2.34), libfdk-aac2 (>= 2.0.1), libfftw3-double3 (>= 3.3.10), libgcc-s1 (>= 4.0), libhamlib4, libopus0 (>= 1.1), libpcap0.8 (>= 0.9.8), libpulse0 (>= 0.99.1), libspeexdsp1 (>= 1.2.1), libstdc++6 (>= 11), zlib1g (>= 1:1.1.4)
+Filename: ./armhf/dream_2.2-20261126_armhf.deb
+Size: 389636
+MD5sum: adc42886d0b8f79c55a8d6ad8be3a443
+SHA1: 8c70784238c0c0a19ab7fd6d04c2ec7100e4f330
+SHA256: b4e8af4de757010a0f7d858af3e9f9964da325389a65a76785a8e5da5073b46b
+Section: hamradio
+Priority: optional
+Homepage: https://sourceforge.net/p/drm
+Description: A software radio for AM and Digital Radio Mondiale (DRM)
+ Dream is a software implementation of a Digital Radio Mondiale (DRM) receiver.
+ With Dream, DRM broadcasts can be received with an SDR dongle or
+ a modified analog receiver (SW, MW, LW) and a PC with a sound card.
+
+Package: dream
+Version: 2.2-20261126
+Architecture: amd64
+Maintainer: Rafael Diniz <rafael@riseup.net>
+Installed-Size: 1507
+Depends: libc6 (>= 2.34), libfdk-aac2 (>= 2.0.1), libfftw3-double3 (>= 3.3.10), libgcc-s1 (>= 4.0), libhamlib4, libopus0 (>= 1.1), libpcap0.8 (>= 0.9.8), libpulse0 (>= 0.99.1), libspeexdsp1 (>= 1.2.1), libstdc++6 (>= 11), zlib1g (>= 1:1.1.4)
+Filename: ./amd64/dream_2.2-20261126_amd64.deb
+Size: 468408
+MD5sum: a5d24307ee1ee12dd6870fd6579a83fc
+SHA1: 5063abdba896bfa4261689a23e48521aa183854d
+SHA256: ae5d664991fcbdd0aa67bf86d91842f9f4df961bb3b4d43555f77b3004cbb0bc
+Section: hamradio
+Priority: optional
+Homepage: https://sourceforge.net/p/drm
+Description: A software radio for AM and Digital Radio Mondiale (DRM)
+ Dream is a software implementation of a Digital Radio Mondiale (DRM) receiver.
+ With Dream, DRM broadcasts can be received with an SDR dongle or
+ a modified analog receiver (SW, MW, LW) and a PC with a sound card.
+
+Package: dream
+Version: 2.2-20261126
+Architecture: arm64
+Maintainer: Rafael Diniz <rafael@riseup.net>
+Installed-Size: 1435
+Depends: libc6 (>= 2.34), libfdk-aac2 (>= 2.0.1), libfftw3-double3 (>= 3.3.10), libgcc-s1 (>= 4.0), libhamlib4, libopus0 (>= 1.1), libpcap0.8 (>= 0.9.8), libpulse0 (>= 0.99.1), libspeexdsp1 (>= 1.2.1), libstdc++6 (>= 11), zlib1g (>= 1:1.1.4)
+Filename: ./arm64/dream_2.2-20261126_arm64.deb
+Size: 422024
+MD5sum: e4ebd88929fb3539eed202285bd0a276
+SHA1: b212711dba28671becc210a738f273c138c206d6
+SHA256: 04399d3eb8c31fcc60d4bafb4c1e8de5cc4a1b576ec9e3d04d99bd1240aa303c
+Section: hamradio
+Priority: optional
+Homepage: https://sourceforge.net/p/drm
+Description: A software radio for AM and Digital Radio Mondiale (DRM)
+ Dream is a software implementation of a Digital Radio Mondiale (DRM) receiver.
+ With Dream, DRM broadcasts can be received with an SDR dongle or
+ a modified analog receiver (SW, MW, LW) and a PC with a sound card.
+
 Package: dream-dbgsym
 Source: dream
 Version: 2.2-2
@@ -1127,6 +1184,60 @@ Size: 9526996
 MD5sum: a8c12c3bb9721263c286540b5650d262
 SHA1: 07d8bff1b10b0fccd89fd017c9419f2314b0051c
 SHA256: 1a5ccc985ca52404cda82b82295c7561c852ee8c39821b2c4647310292f208a6
+Section: debug
+Priority: optional
+Description: debug symbols for dream
+Build-Ids: 0bdbbdf74362a556506eeaa18c44cf6f5cb6f18d
+
+Package: dream-dbgsym
+Source: dream
+Version: 2.2-20261126
+Auto-Built-Package: debug-symbols
+Architecture: armhf
+Maintainer: Rafael Diniz <rafael@riseup.net>
+Installed-Size: 9661
+Depends: dream (= 2.2-20261126)
+Filename: ./armhf/dream-dbgsym_2.2-20261126_armhf.deb
+Size: 9543100
+MD5sum: e6e4d9bff46441ac35d2cac843da4b92
+SHA1: d1372ffaab260df21afa257019d53a564d1708a7
+SHA256: 1c71f5b9191109e300af003e3c449da05174bc1698f0b5d6eb2452dd19d3a56f
+Section: debug
+Priority: optional
+Description: debug symbols for dream
+Build-Ids: b689b4a527bc1e56c800bd8fb69c606e7541730c
+
+Package: dream-dbgsym
+Source: dream
+Version: 2.2-20261126
+Auto-Built-Package: debug-symbols
+Architecture: amd64
+Maintainer: Rafael Diniz <rafael@riseup.net>
+Installed-Size: 9828
+Depends: dream (= 2.2-20261126)
+Filename: ./amd64/dream-dbgsym_2.2-20261126_amd64.deb
+Size: 9733952
+MD5sum: 25cfd5c3c5d75bc6f30a74438dd37240
+SHA1: ec9d65becac2b235eb4a94f881d8ecfa652f82ab
+SHA256: 57d6b14899f6e963bec7c24b162eda9bebf901893d090b5d8da2313c4d2c8aae
+Section: debug
+Priority: optional
+Description: debug symbols for dream
+Build-Ids: 4515eafc8599e6486554b2ba8e667e849a530d7c
+
+Package: dream-dbgsym
+Source: dream
+Version: 2.2-20261126
+Auto-Built-Package: debug-symbols
+Architecture: arm64
+Maintainer: Rafael Diniz <rafael@riseup.net>
+Installed-Size: 9664
+Depends: dream (= 2.2-20261126)
+Filename: ./arm64/dream-dbgsym_2.2-20261126_arm64.deb
+Size: 9527196
+MD5sum: 7803db0473537a8952c4c0f41517d41b
+SHA1: 7bcb4ea13e42bc065e667ee1be609f49f2397a95
+SHA256: 9599f93861143717010c4f22b8d431d3d196412489780f422d3f5f3f68ad2b29
 Section: debug
 Priority: optional
 Description: debug symbols for dream
