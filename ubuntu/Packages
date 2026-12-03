@@ -1089,13 +1089,13 @@ Source: csdr
 Version: 0.18.45
 Architecture: armhf
 Maintainer: Marat Fayzullin <luarvique@gmail.com>
-Installed-Size: 565
+Installed-Size: 577
 Depends: libc6 (>= 2.29), libfftw3-single3 (>= 3.3.5), libgcc-s1 (>= 3.5), libsamplerate0 (>= 0.1.8), libstdc++6 (>= 12)
 Filename: ./armhf/libcsdr0_0.18.45_armhf.deb
-Size: 148992
-MD5sum: 3b8c4c690aa11c2507a6015516ee84ac
-SHA1: 453505e70165c94d9aec895b9ff8541e01077924
-SHA256: 96125d45e429fc736b4ecd0a2789a01571289de9cc0c52f82aa4b602f1e02cd5
+Size: 150552
+MD5sum: 899b6a4ba1533158939657e03deacc79
+SHA1: e9a5dc340a6e08357169ae623e2a0bba4a0c3fbc
+SHA256: be6cc68d1f9dad9ee2f9bb3cbf6085669b97f5bf421ec7d3ad3f5f10c1244617
 Section: hamradio
 Priority: optional
 Description: simple library for software defined radio
@@ -1106,13 +1106,13 @@ Source: csdr
 Version: 0.18.45
 Architecture: amd64
 Maintainer: Marat Fayzullin <luarvique@gmail.com>
-Installed-Size: 889
+Installed-Size: 901
 Depends: libc6 (>= 2.35), libfftw3-single3 (>= 3.3.5), libgcc-s1 (>= 3.0), libsamplerate0 (>= 0.1.8), libstdc++6 (>= 12)
 Filename: ./amd64/libcsdr0_0.18.45_amd64.deb
-Size: 187100
-MD5sum: e3ba819b2bc9e41f7565ac8703d4c7e2
-SHA1: 3368012c933245f5412c46092bc1eeaf772337e0
-SHA256: 0e93faee8733d6cb4920d5f8f8858cd1e45432b452c255f8c4ed89e4d6305eab
+Size: 189052
+MD5sum: 0e0d3655b53c52f0a4c2ae445540be06
+SHA1: 05065053691236ba8b41c5be145d162cfa31c82d
+SHA256: 935ebaa43487a9c8ad510f7f71791fa2bad88cf722b3a6b1587c2650720ef5a6
 Section: hamradio
 Priority: optional
 Description: simple library for software defined radio
@@ -1123,13 +1123,13 @@ Source: csdr
 Version: 0.18.45
 Architecture: arm64
 Maintainer: Marat Fayzullin <luarvique@gmail.com>
-Installed-Size: 853
+Installed-Size: 865
 Depends: libc6 (>= 2.29), libfftw3-single3 (>= 3.3.5), libgcc-s1 (>= 3.0), libsamplerate0 (>= 0.1.8), libstdc++6 (>= 12)
 Filename: ./arm64/libcsdr0_0.18.45_arm64.deb
-Size: 169788
-MD5sum: 624d6e60795f934ab28a1839880871d7
-SHA1: cb0b282afeaaa0ac9599714ef208119ab93c92f0
-SHA256: 1362ccd343dbde5db1d9cf9ddc8fa1a8c626a65a9957292dd2c17748ab366629
+Size: 172156
+MD5sum: cb17a4d81737b2beedafa4bbf3c377f9
+SHA1: 7ea0dfc290daa28c625fa0cf5ee696747e39632e
+SHA256: 238deb3084e5233cec2727bd9ad051c251da7f8d8ec26ae287392e3def724089
 Section: hamradio
 Priority: optional
 Description: simple library for software defined radio
@@ -1464,17 +1464,17 @@ Description: NRSC5 decoder
  Command-line NRSC5 decoder, with a library.
 
 Package: openwebrx
-Version: 1.2.132
+Version: 1.2.133
 Architecture: all
 Maintainer: Marat Fayzullin <luarvique@gmail.com>
-Installed-Size: 3866
+Installed-Size: 3872
 Depends: adduser, python3 (>= 3.5), python3-distutils-extra, owrx-connector (>= 0.6.5), python3-csdr (>= 0.18.45), python3:any, debconf (>= 0.5) | debconf-2.0
-Recommends: python3-digiham (>= 0.6.11), direwolf (>= 1.4), wsjtx, js8call, runds-connector (>= 0.2), hpsdrconnector, aprs-symbols, m17-demod, python3-js8py (>= 0.1), nmux (>= 0.18), codecserver (>= 0.1), msk144decoder, dump1090-fa-minimal, dump978-fa-minimal, dumphfdl, dumpvdl2, acarsdec (>= 4.0), rtl-433, extra-sdr-drivers, perseus-tools, dream-headless, codec2, redsea, python3-csdr-eti, python3-paho-mqtt, python3-meshtastic, python3-pycryptodome, dablin (>= 1.15), multimon-ng, imagemagick, nrsc5, libhamlib-utils, csdr-skimmer, sonde-decoders, dxlaprs-lora, lame, dream
-Filename: ./armhf/openwebrx_1.2.132_all.deb
-Size: 1065316
-MD5sum: 8bb84f1a2b2cee578bf8446e4cda3e1a
-SHA1: 52e52c1d45e2a8847ade334e258abd6dd1da2139
-SHA256: 3264615499255d885a67711c33949d53a232be9dcf5f0cd12263ac7ab9d76132
+Recommends: python3-digiham (>= 0.6.11), direwolf (>= 1.4), wsjtx, js8call, runds-connector (>= 0.2), hpsdrconnector, aprs-symbols, m17-demod, python3-js8py (>= 0.1), nmux (>= 0.18), codecserver (>= 0.1), msk144decoder, dump1090-fa-minimal, dump978-fa-minimal, dumphfdl, dumpvdl2, acarsdec (>= 4.0), rtl-433, extra-sdr-drivers, perseus-tools, dream-headless, codec2, redsea, python3-csdr-eti, python3-paho-mqtt, python3-meshtastic, python3-pycryptodome, dablin (>= 1.16), multimon-ng, imagemagick, nrsc5, libhamlib-utils, csdr-skimmer, sonde-decoders, dxlaprs-lora, lame, dream
+Filename: ./armhf/openwebrx_1.2.133_all.deb
+Size: 1066196
+MD5sum: 3c88b741f0ae0af5927fa0927d2375da
+SHA1: da13df9ef424d68fccb724e95a37d0a9b8daac46
+SHA256: 84d3a616357b7bdd75eab0cd55a38bdcf48798f8c9af9c2c322bed81624f2b43
 Section: hamradio
 Priority: optional
 Homepage: https://www.openwebrx.de/
@@ -1482,17 +1482,17 @@ Description: multi-user web sdr
  Open source, multi-user SDR receiver with a web interface
 
 Package: openwebrx
-Version: 1.2.132
+Version: 1.2.133
 Architecture: all
 Maintainer: Marat Fayzullin <luarvique@gmail.com>
-Installed-Size: 3866
+Installed-Size: 3872
 Depends: adduser, python3 (>= 3.5), python3-distutils-extra, owrx-connector (>= 0.6.5), python3-csdr (>= 0.18.45), python3:any, debconf (>= 0.5) | debconf-2.0
-Recommends: python3-digiham (>= 0.6.11), direwolf (>= 1.4), wsjtx, js8call, runds-connector (>= 0.2), hpsdrconnector, aprs-symbols, m17-demod, python3-js8py (>= 0.1), nmux (>= 0.18), codecserver (>= 0.1), msk144decoder, dump1090-fa-minimal, dump978-fa-minimal, dumphfdl, dumpvdl2, acarsdec (>= 4.0), rtl-433, extra-sdr-drivers, perseus-tools, dream-headless, codec2, redsea, python3-csdr-eti, python3-paho-mqtt, python3-meshtastic, python3-pycryptodome, dablin (>= 1.15), multimon-ng, imagemagick, nrsc5, libhamlib-utils, csdr-skimmer, sonde-decoders, dxlaprs-lora, lame, dream
-Filename: ./amd64/openwebrx_1.2.132_all.deb
-Size: 1065316
-MD5sum: 8bb84f1a2b2cee578bf8446e4cda3e1a
-SHA1: 52e52c1d45e2a8847ade334e258abd6dd1da2139
-SHA256: 3264615499255d885a67711c33949d53a232be9dcf5f0cd12263ac7ab9d76132
+Recommends: python3-digiham (>= 0.6.11), direwolf (>= 1.4), wsjtx, js8call, runds-connector (>= 0.2), hpsdrconnector, aprs-symbols, m17-demod, python3-js8py (>= 0.1), nmux (>= 0.18), codecserver (>= 0.1), msk144decoder, dump1090-fa-minimal, dump978-fa-minimal, dumphfdl, dumpvdl2, acarsdec (>= 4.0), rtl-433, extra-sdr-drivers, perseus-tools, dream-headless, codec2, redsea, python3-csdr-eti, python3-paho-mqtt, python3-meshtastic, python3-pycryptodome, dablin (>= 1.16), multimon-ng, imagemagick, nrsc5, libhamlib-utils, csdr-skimmer, sonde-decoders, dxlaprs-lora, lame, dream
+Filename: ./amd64/openwebrx_1.2.133_all.deb
+Size: 1066196
+MD5sum: 3c88b741f0ae0af5927fa0927d2375da
+SHA1: da13df9ef424d68fccb724e95a37d0a9b8daac46
+SHA256: 84d3a616357b7bdd75eab0cd55a38bdcf48798f8c9af9c2c322bed81624f2b43
 Section: hamradio
 Priority: optional
 Homepage: https://www.openwebrx.de/
@@ -1500,17 +1500,17 @@ Description: multi-user web sdr
  Open source, multi-user SDR receiver with a web interface
 
 Package: openwebrx
-Version: 1.2.132
+Version: 1.2.133
 Architecture: all
 Maintainer: Marat Fayzullin <luarvique@gmail.com>
-Installed-Size: 3866
+Installed-Size: 3872
 Depends: adduser, python3 (>= 3.5), python3-distutils-extra, owrx-connector (>= 0.6.5), python3-csdr (>= 0.18.45), python3:any, debconf (>= 0.5) | debconf-2.0
-Recommends: python3-digiham (>= 0.6.11), direwolf (>= 1.4), wsjtx, js8call, runds-connector (>= 0.2), hpsdrconnector, aprs-symbols, m17-demod, python3-js8py (>= 0.1), nmux (>= 0.18), codecserver (>= 0.1), msk144decoder, dump1090-fa-minimal, dump978-fa-minimal, dumphfdl, dumpvdl2, acarsdec (>= 4.0), rtl-433, extra-sdr-drivers, perseus-tools, dream-headless, codec2, redsea, python3-csdr-eti, python3-paho-mqtt, python3-meshtastic, python3-pycryptodome, dablin (>= 1.15), multimon-ng, imagemagick, nrsc5, libhamlib-utils, csdr-skimmer, sonde-decoders, dxlaprs-lora, lame, dream
-Filename: ./arm64/openwebrx_1.2.132_all.deb
-Size: 1065316
-MD5sum: 8bb84f1a2b2cee578bf8446e4cda3e1a
-SHA1: 52e52c1d45e2a8847ade334e258abd6dd1da2139
-SHA256: 3264615499255d885a67711c33949d53a232be9dcf5f0cd12263ac7ab9d76132
+Recommends: python3-digiham (>= 0.6.11), direwolf (>= 1.4), wsjtx, js8call, runds-connector (>= 0.2), hpsdrconnector, aprs-symbols, m17-demod, python3-js8py (>= 0.1), nmux (>= 0.18), codecserver (>= 0.1), msk144decoder, dump1090-fa-minimal, dump978-fa-minimal, dumphfdl, dumpvdl2, acarsdec (>= 4.0), rtl-433, extra-sdr-drivers, perseus-tools, dream-headless, codec2, redsea, python3-csdr-eti, python3-paho-mqtt, python3-meshtastic, python3-pycryptodome, dablin (>= 1.16), multimon-ng, imagemagick, nrsc5, libhamlib-utils, csdr-skimmer, sonde-decoders, dxlaprs-lora, lame, dream
+Filename: ./arm64/openwebrx_1.2.133_all.deb
+Size: 1066196
+MD5sum: 3c88b741f0ae0af5927fa0927d2375da
+SHA1: da13df9ef424d68fccb724e95a37d0a9b8daac46
+SHA256: 84d3a616357b7bdd75eab0cd55a38bdcf48798f8c9af9c2c322bed81624f2b43
 Section: hamradio
 Priority: optional
 Homepage: https://www.openwebrx.de/
@@ -1633,10 +1633,10 @@ Maintainer: Marat Fayzullin <luarvique@gmail.com>
 Installed-Size: 150
 Depends: libcsdr0 (>= 0.18.45), python3 (<< 3.11), python3 (>= 3.10~), python3:any, libc6 (>= 2.4), libgcc-s1 (>= 3.5), libstdc++6 (>= 11)
 Filename: ./armhf/python3-csdr_0.18.45_armhf.deb
-Size: 39760
-MD5sum: 147530b4348d72d12bdf0d8fbf5fa965
-SHA1: dd3312eb1653013329a142138bd32cc2aad0b05a
-SHA256: 96e6b78ebbae502a9ba02f5c02273dc4fd4965553a8d4af295a5f629615c1159
+Size: 39592
+MD5sum: be5ddbc6b44781ad43c59d535489ed79
+SHA1: e4ff510c91707f9c521f55b3c5f9e7aa8dfa768b
+SHA256: 0a03b34bcfb77ae4fd394d1bfb9a0c49e254f3ff7eef6a6ad6e2eb2d40ccb828
 Section: hamradio
 Priority: optional
 Description: Python bindings for libcsdr
@@ -1651,10 +1651,10 @@ Maintainer: Marat Fayzullin <luarvique@gmail.com>
 Installed-Size: 207
 Depends: libcsdr0 (>= 0.18.45), python3 (<< 3.11), python3 (>= 3.10~), python3:any, libc6 (>= 2.14), libgcc-s1 (>= 3.3.1), libstdc++6 (>= 11)
 Filename: ./amd64/python3-csdr_0.18.45_amd64.deb
-Size: 41552
-MD5sum: 7020dfd945f216019d830d29be2b923f
-SHA1: 441adf92563770e2842bda1fc416589ad389de10
-SHA256: f165862b7d33982b4fd57aab51cdcbcf45516075ad34e3a7c282fb467c4e3584
+Size: 41640
+MD5sum: 69876fe4bdbb70559118f715e5a094c9
+SHA1: 40328ff3950bd4bacb0df67a2503600eeadc4fb3
+SHA256: a6b8f8cd5c92a3d06ba2397753c9189883f470f13ee17ad063d32d6d0176d82c
 Section: hamradio
 Priority: optional
 Description: Python bindings for libcsdr
@@ -1666,13 +1666,13 @@ Source: pycsdr
 Version: 0.18.45
 Architecture: arm64
 Maintainer: Marat Fayzullin <luarvique@gmail.com>
-Installed-Size: 207
+Installed-Size: 203
 Depends: libcsdr0 (>= 0.18.45), python3 (<< 3.11), python3 (>= 3.10~), python3:any, libc6 (>= 2.17), libgcc-s1 (>= 3.3.1), libstdc++6 (>= 11)
 Filename: ./arm64/python3-csdr_0.18.45_arm64.deb
-Size: 39352
-MD5sum: a2f2238ebd7dddd8a82bd2b7a260c980
-SHA1: 5a132e0ae2fcf26704aa996ec1aaa73f2065da67
-SHA256: 7b17e8491290786c27b1e9f09993eb9563c61c90060ffbbbc0cdeb0146cc31af
+Size: 39356
+MD5sum: 2515c21dcc7ac2a6447fbfe8b88ecc2f
+SHA1: 5cac375f8607a408b5343d0da4f260eb0eae0756
+SHA256: 5924a95425c4033b6752c753d0062700434fbb0c8e11413d1da62e0cabd77f59
 Section: hamradio
 Priority: optional
 Description: Python bindings for libcsdr
