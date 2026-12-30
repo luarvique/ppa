@@ -968,114 +968,57 @@ Description: debug symbols for digiham
 Build-Ids: 17286b111c5fad6103bcef3193e297dc51a8c3e9 266a5759e03ad53aaeb81b5d8f65a816176e251d 2af382dc4944d645473f76cab99606691a6e8443 5ce7fa46dad01643068b86c820d5957ffe57318f 6822267538ac4e7d2f6f6e79c90569a625f5b75f 6a82e2ec1d667e8e64095d3c68fa7bdd5acb50a4 82ea6d49102daf6897239d5daf1242120d91642e b35715e521606c3481362a4d879a4a60ab5e75a6 c68cce46088bdffad2d6258056115a8e5ffad4d4 fb99a6beceb0c3388067d08ba6fbb00544568825 fdcd104b63e85bf7a1a82878da71b13f0af0981f
 
 Package: dream
-Version: 2.2-20251114
+Version: 2.2.5-1
 Architecture: armhf
 Maintainer: Rafael Diniz <rafael@riseup.net>
-Installed-Size: 891
+Installed-Size: 867
 Depends: libc6 (>= 2.34), libfdk-aac2 (>= 2.0.1), libfftw3-double3 (>= 3.3.10), libgcc-s1 (>= 4.0), libhamlib4, libopus0 (>= 1.1), libpcap0.8 (>= 0.9.8), libpulse0 (>= 0.99.1), libspeexdsp1 (>= 1.2.1), libstdc++6 (>= 11), zlib1g (>= 1:1.1.4)
-Filename: ./armhf/dream_2.2-20251114_armhf.deb
-Size: 389804
-MD5sum: b543974ffee1db0ab959c63bbc424181
-SHA1: 97cb78d2819836907af2679a69ff021c35c69e51
-SHA256: b3a7919824ceb81c286a4325f7d265b86079a851df26b1fd0d5708e00f4b17c4
+Filename: ./armhf/dream_2.2.5-1_armhf.deb
+Size: 378428
+MD5sum: 2fab0e38ade8034f7be2fde0b21af621
+SHA1: ed28a575dd67787df9e3d23278f6c3cbea0c5c5e
+SHA256: 8871c9df4363ac67babda61ec782316d2b2da422868bcd0649d8d96f568b8963
 Section: hamradio
 Priority: optional
-Homepage: https://sourceforge.net/p/drm
+Homepage: https://github.com/wwek/dream
 Description: A software radio for AM and Digital Radio Mondiale (DRM)
  Dream is a software implementation of a Digital Radio Mondiale (DRM) receiver.
  With Dream, DRM broadcasts can be received with an SDR dongle or
  a modified analog receiver (SW, MW, LW) and a PC with a sound card.
 
 Package: dream
-Version: 2.2-20251114
+Version: 2.2.5-1
 Architecture: amd64
 Maintainer: Rafael Diniz <rafael@riseup.net>
-Installed-Size: 1507
+Installed-Size: 1491
 Depends: libc6 (>= 2.34), libfdk-aac2 (>= 2.0.1), libfftw3-double3 (>= 3.3.10), libgcc-s1 (>= 4.0), libhamlib4, libopus0 (>= 1.1), libpcap0.8 (>= 0.9.8), libpulse0 (>= 0.99.1), libspeexdsp1 (>= 1.2.1), libstdc++6 (>= 11), zlib1g (>= 1:1.1.4)
-Filename: ./amd64/dream_2.2-20251114_amd64.deb
-Size: 468100
-MD5sum: e77f86b24f6a8b80a91cf9862ec47629
-SHA1: a708be3d0a5818ba8d6f0144e68d99d1e33c47c9
-SHA256: 30c1cc461b86dee8a0173ed629317845e2c799fe79d037ce54bd8c773126a7c7
+Filename: ./amd64/dream_2.2.5-1_amd64.deb
+Size: 465252
+MD5sum: b204047ce28523fd6c72cb2383ef5625
+SHA1: ed6f6faaa6967d22e47f944d1281bb5b90f3d4df
+SHA256: d18239a090cfa82b05a5810c7e946df0bd2e7630f31f812e7f5790d12d30c0b5
 Section: hamradio
 Priority: optional
-Homepage: https://sourceforge.net/p/drm
+Homepage: https://github.com/wwek/dream
 Description: A software radio for AM and Digital Radio Mondiale (DRM)
  Dream is a software implementation of a Digital Radio Mondiale (DRM) receiver.
  With Dream, DRM broadcasts can be received with an SDR dongle or
  a modified analog receiver (SW, MW, LW) and a PC with a sound card.
 
 Package: dream
-Version: 2.2-20251114
+Version: 2.2.5-1
 Architecture: arm64
 Maintainer: Rafael Diniz <rafael@riseup.net>
 Installed-Size: 1435
 Depends: libc6 (>= 2.34), libfdk-aac2 (>= 2.0.1), libfftw3-double3 (>= 3.3.10), libgcc-s1 (>= 4.0), libhamlib4, libopus0 (>= 1.1), libpcap0.8 (>= 0.9.8), libpulse0 (>= 0.99.1), libspeexdsp1 (>= 1.2.1), libstdc++6 (>= 11), zlib1g (>= 1:1.1.4)
-Filename: ./arm64/dream_2.2-20251114_arm64.deb
-Size: 422208
-MD5sum: 742a60bca0edf84f3479721c86d1fe3a
-SHA1: de368b18239412dce137e724338114bbf22e12f3
-SHA256: 0b3a7279ea9691a0d4921e472aaa3f89ec4137c2f83b4a460acbdbddfa71422b
+Filename: ./arm64/dream_2.2.5-1_arm64.deb
+Size: 415316
+MD5sum: 1add749355bf6943a44cdec1f7a71d00
+SHA1: fe115558dadfb1e5c3f9c2fe727ae798e8717a06
+SHA256: d10d95bb2b2c4e43b923df5eac34f38e90f5de17c182e715fc9f3047cc19d7c9
 Section: hamradio
 Priority: optional
-Homepage: https://sourceforge.net/p/drm
-Description: A software radio for AM and Digital Radio Mondiale (DRM)
- Dream is a software implementation of a Digital Radio Mondiale (DRM) receiver.
- With Dream, DRM broadcasts can be received with an SDR dongle or
- a modified analog receiver (SW, MW, LW) and a PC with a sound card.
-
-Package: dream
-Version: 2.2-20261126
-Architecture: armhf
-Maintainer: Rafael Diniz <rafael@riseup.net>
-Installed-Size: 891
-Depends: libc6 (>= 2.34), libfdk-aac2 (>= 2.0.1), libfftw3-double3 (>= 3.3.10), libgcc-s1 (>= 4.0), libhamlib4, libopus0 (>= 1.1), libpcap0.8 (>= 0.9.8), libpulse0 (>= 0.99.1), libspeexdsp1 (>= 1.2.1), libstdc++6 (>= 11), zlib1g (>= 1:1.1.4)
-Filename: ./armhf/dream_2.2-20261126_armhf.deb
-Size: 389636
-MD5sum: adc42886d0b8f79c55a8d6ad8be3a443
-SHA1: 8c70784238c0c0a19ab7fd6d04c2ec7100e4f330
-SHA256: b4e8af4de757010a0f7d858af3e9f9964da325389a65a76785a8e5da5073b46b
-Section: hamradio
-Priority: optional
-Homepage: https://sourceforge.net/p/drm
-Description: A software radio for AM and Digital Radio Mondiale (DRM)
- Dream is a software implementation of a Digital Radio Mondiale (DRM) receiver.
- With Dream, DRM broadcasts can be received with an SDR dongle or
- a modified analog receiver (SW, MW, LW) and a PC with a sound card.
-
-Package: dream
-Version: 2.2-20261126
-Architecture: amd64
-Maintainer: Rafael Diniz <rafael@riseup.net>
-Installed-Size: 1507
-Depends: libc6 (>= 2.34), libfdk-aac2 (>= 2.0.1), libfftw3-double3 (>= 3.3.10), libgcc-s1 (>= 4.0), libhamlib4, libopus0 (>= 1.1), libpcap0.8 (>= 0.9.8), libpulse0 (>= 0.99.1), libspeexdsp1 (>= 1.2.1), libstdc++6 (>= 11), zlib1g (>= 1:1.1.4)
-Filename: ./amd64/dream_2.2-20261126_amd64.deb
-Size: 468408
-MD5sum: a5d24307ee1ee12dd6870fd6579a83fc
-SHA1: 5063abdba896bfa4261689a23e48521aa183854d
-SHA256: ae5d664991fcbdd0aa67bf86d91842f9f4df961bb3b4d43555f77b3004cbb0bc
-Section: hamradio
-Priority: optional
-Homepage: https://sourceforge.net/p/drm
-Description: A software radio for AM and Digital Radio Mondiale (DRM)
- Dream is a software implementation of a Digital Radio Mondiale (DRM) receiver.
- With Dream, DRM broadcasts can be received with an SDR dongle or
- a modified analog receiver (SW, MW, LW) and a PC with a sound card.
-
-Package: dream
-Version: 2.2-20261126
-Architecture: arm64
-Maintainer: Rafael Diniz <rafael@riseup.net>
-Installed-Size: 1435
-Depends: libc6 (>= 2.34), libfdk-aac2 (>= 2.0.1), libfftw3-double3 (>= 3.3.10), libgcc-s1 (>= 4.0), libhamlib4, libopus0 (>= 1.1), libpcap0.8 (>= 0.9.8), libpulse0 (>= 0.99.1), libspeexdsp1 (>= 1.2.1), libstdc++6 (>= 11), zlib1g (>= 1:1.1.4)
-Filename: ./arm64/dream_2.2-20261126_arm64.deb
-Size: 422024
-MD5sum: e4ebd88929fb3539eed202285bd0a276
-SHA1: b212711dba28671becc210a738f273c138c206d6
-SHA256: 04399d3eb8c31fcc60d4bafb4c1e8de5cc4a1b576ec9e3d04d99bd1240aa303c
-Section: hamradio
-Priority: optional
-Homepage: https://sourceforge.net/p/drm
+Homepage: https://github.com/wwek/dream
 Description: A software radio for AM and Digital Radio Mondiale (DRM)
  Dream is a software implementation of a Digital Radio Mondiale (DRM) receiver.
  With Dream, DRM broadcasts can be received with an SDR dongle or
@@ -5321,16 +5264,16 @@ Description: debug symbols for redsea
 Build-Ids: 4a601dba30f4cab10121651a048d38ff5ee05290
 
 Package: rtl-433
-Version: 25.12-1
+Version: 26.07+git20261230.022705.aff3015-2
 Architecture: armhf
 Maintainer: Debian Hamradio Maintainers <debian-hams@lists.debian.org>
-Installed-Size: 889
+Installed-Size: 1262
 Depends: libc6 (>= 2.34), librtlsdr0 (>= 0.6.0), libsoapysdr0.8 (>= 0.8.1), libusb-1.0-0 (>= 2:1.0.16)
-Filename: ./armhf/rtl-433_25.12-1_armhf.deb
-Size: 392108
-MD5sum: eb076646cf8308eb5d13c8f759da33ba
-SHA1: a25fcd9400c15b8f4ce7f0dfcbfd8bed43e88888
-SHA256: 73ed3354adae26c6ac5e359dac817a495ccf5185d736a164a60ea1c7354f65db
+Filename: ./armhf/rtl-433_26.07+git20261230.022705.aff3015-2_armhf.deb
+Size: 534352
+MD5sum: 945a1b34898d4e467c909ca11d5a0509
+SHA1: 3646d124647879a13720d2768324862d3874dd57
+SHA256: 5099a19c8ed5f323a32146f3216d83d7f30af80584c901a7dceca74cf9e58d8c
 Section: hamradio
 Priority: optional
 Homepage: https://github.com/merbanan/rtl_433
@@ -5339,16 +5282,16 @@ Description: Decode 433.9 Mhz data
  433.9 MHz like temperature sensors.
 
 Package: rtl-433
-Version: 25.12-1
+Version: 26.07+git20261230.022705.aff3015-2
 Architecture: amd64
 Maintainer: Debian Hamradio Maintainers <debian-hams@lists.debian.org>
-Installed-Size: 1229
+Installed-Size: 1658
 Depends: libc6 (>= 2.34), librtlsdr0 (>= 0.6.0), libsoapysdr0.8 (>= 0.8.1), libusb-1.0-0 (>= 2:1.0.16)
-Filename: ./amd64/rtl-433_25.12-1_amd64.deb
-Size: 425948
-MD5sum: f03eaa57b208fd62eec7a332c21e354e
-SHA1: db16f17702df66dc68fe273dac29c870591beb12
-SHA256: a50239e13206689afe41181e8a7d5c69031a4c1678ce4bea17b6fd88f8fcf52c
+Filename: ./amd64/rtl-433_26.07+git20261230.022705.aff3015-2_amd64.deb
+Size: 576896
+MD5sum: 39b622542f811df9a21810c137291e73
+SHA1: bc1c4b481de2e901f12e5f429c2ae8d7abed6153
+SHA256: aff8007bd8167eef336fdfa2c7cfebb912544350b0db2be9c928dd2ba2c5aac5
 Section: hamradio
 Priority: optional
 Homepage: https://github.com/merbanan/rtl_433
@@ -5357,16 +5300,16 @@ Description: Decode 433.9 Mhz data
  433.9 MHz like temperature sensors.
 
 Package: rtl-433
-Version: 25.12-1
+Version: 26.07+git20261230.022705.aff3015-2
 Architecture: arm64
 Maintainer: Debian Hamradio Maintainers <debian-hams@lists.debian.org>
-Installed-Size: 1234
+Installed-Size: 1683
 Depends: libc6 (>= 2.34), librtlsdr0 (>= 0.6.0), libsoapysdr0.8 (>= 0.8.1), libusb-1.0-0 (>= 2:1.0.16)
-Filename: ./arm64/rtl-433_25.12-1_arm64.deb
-Size: 413760
-MD5sum: 57e27866e4b5d2d28c728fc1dc759b5d
-SHA1: 90719c4ca742d3b6604a48fdbb3003bb5ddc61be
-SHA256: 48324ce22aa7b6439500876adb6ceb4e5713bc7e216096ece4d1e3e026af8177
+Filename: ./arm64/rtl-433_26.07+git20261230.022705.aff3015-2_arm64.deb
+Size: 546276
+MD5sum: b0f135a2c985bab5709be05cdf600613
+SHA1: 8c3f8fa76c85cc9ee6127ec0176face4f5ff0544
+SHA256: 07ddfc0d49dd8ac5c7fc825bd2348e9e1d74a521d845d20a68238b840c5c7e9a
 Section: hamradio
 Priority: optional
 Homepage: https://github.com/merbanan/rtl_433
@@ -5376,57 +5319,57 @@ Description: Decode 433.9 Mhz data
 
 Package: rtl-433-dbgsym
 Source: rtl-433
-Version: 25.12-1
+Version: 26.07+git20261230.022705.aff3015-2
 Auto-Built-Package: debug-symbols
 Architecture: armhf
 Maintainer: Debian Hamradio Maintainers <debian-hams@lists.debian.org>
-Installed-Size: 904
-Depends: rtl-433 (= 25.12-1)
-Filename: ./armhf/rtl-433-dbgsym_25.12-1_armhf.deb
-Size: 827152
-MD5sum: 978f2a06a988cd6fba9719010f9f8f80
-SHA1: 500b4d035bbaa3865ad7a59d20420316b0c25726
-SHA256: 4e8ec6e4dac0461d99760a6b067826848fec611c2c3b0992c28749d5082d057b
+Installed-Size: 1277
+Depends: rtl-433 (= 26.07+git20261230.022705.aff3015-2)
+Filename: ./armhf/rtl-433-dbgsym_26.07+git20261230.022705.aff3015-2_armhf.deb
+Size: 1178744
+MD5sum: 3cadd57126d0266af07c30bc6e54e2ba
+SHA1: 3a5355e5bfbacb06285bda91018d6cf09a40b445
+SHA256: 98a0c8da80d9edf6c400e70e850265038213da45bf219c8109542f6448fb1390
 Section: debug
 Priority: optional
 Description: debug symbols for rtl-433
-Build-Ids: cf363fc6d851b65a61281d0c9ff2469c10fda869
+Build-Ids: a7408695811d99c29cb5af8e309ab055def2e056
 
 Package: rtl-433-dbgsym
 Source: rtl-433
-Version: 25.12-1
+Version: 26.07+git20261230.022705.aff3015-2
 Auto-Built-Package: debug-symbols
 Architecture: amd64
 Maintainer: Debian Hamradio Maintainers <debian-hams@lists.debian.org>
-Installed-Size: 873
-Depends: rtl-433 (= 25.12-1)
-Filename: ./amd64/rtl-433-dbgsym_25.12-1_amd64.deb
-Size: 810492
-MD5sum: a05d9dad94585c9975cd78150eb0902f
-SHA1: d59e59cecf1d771d1b62f467e498079ec02aebaf
-SHA256: 3e3afa8f4b8c4f6cc25c89c7833951740799358fcdc99501a9027a544848bec6
+Installed-Size: 1281
+Depends: rtl-433 (= 26.07+git20261230.022705.aff3015-2)
+Filename: ./amd64/rtl-433-dbgsym_26.07+git20261230.022705.aff3015-2_amd64.deb
+Size: 1203184
+MD5sum: e64cde1b78ed0c0b12c2fa26da09bd4e
+SHA1: f5a17930be126b15841a6331a61ee8a51b5f98f2
+SHA256: fee64ee7fcbf8d6a597551dcc01686fa0d9330bb4e05d9c4adeb7bc73d70af91
 Section: debug
 Priority: optional
 Description: debug symbols for rtl-433
-Build-Ids: 23991039af9ccff619d6962e2f5a40ad4519b936
+Build-Ids: f3defa6578d7d9bc2ae2fa2938e3f16b2ac2efd7
 
 Package: rtl-433-dbgsym
 Source: rtl-433
-Version: 25.12-1
+Version: 26.07+git20261230.022705.aff3015-2
 Auto-Built-Package: debug-symbols
 Architecture: arm64
 Maintainer: Debian Hamradio Maintainers <debian-hams@lists.debian.org>
-Installed-Size: 923
-Depends: rtl-433 (= 25.12-1)
-Filename: ./arm64/rtl-433-dbgsym_25.12-1_arm64.deb
-Size: 830664
-MD5sum: 5bd503120511e560f082d8b26689f9bc
-SHA1: 2985e52fdb7bc3af4b41b913347e48c5740d18a3
-SHA256: b11524efc5a1322020e4ea603d91685a550d0c2bb68ce8c9b7de25e7c0a7ff68
+Installed-Size: 1303
+Depends: rtl-433 (= 26.07+git20261230.022705.aff3015-2)
+Filename: ./arm64/rtl-433-dbgsym_26.07+git20261230.022705.aff3015-2_arm64.deb
+Size: 1181120
+MD5sum: ed270164ddd54ea0482093331181d9ad
+SHA1: 9b5892c929f5ce19252beea2ea466ef420c86256
+SHA256: 960d59f8b56d0b2314b161e8b4c992b122d23a0de8bb56bf97f9b6086d6ec1bb
 Section: debug
 Priority: optional
 Description: debug symbols for rtl-433
-Build-Ids: ff1675430e504e131f997ed3a467866c1a2594d8
+Build-Ids: 5e8c455ac67ab555d45d77808a7b9e5ff923ad47
 
 Package: rtl-connector
 Source: owrx-connector
